@@ -73,3 +73,6 @@ ul{
     list-style: none;
     padding: 0;
 }
+details{
+    line-height: 1.8;
+}
